@@ -1,0 +1,51 @@
+PASS SMA windows 
+PASS SMA exact length 
+PASS SMA short 
+PASS SMA fractional 
+PASS EMA recurrence 
+PASS EMA identity 
+PASS EMA invalid 
+PASS MACD spread 
+PASS MACD signal 
+PASS MACD histogram 
+PASS MACD flat 
+PASS MACD order 
+PASS Population SD 
+PASS SD singleton 
+PASS SD empty 
+PASS Slope and intercept 
+PASS Predictions 
+PASS Offset bounds 
+PASS Excess length 
+PASS Invalid offset 
+PASS RSI gain 
+PASS RSI loss 
+PASS RSI neutral 
+PASS RSI mixed 
+PASS RSI short 
+PASS K smoothing 
+PASS D smoothing 
+PASS Flat range 
+PASS Insufficient history 
+PASS Crossover ties 
+PASS Crossunder ties 
+PASS Single row 
+PASS Size mismatch 
+PASS Missing pair 
+         Last      SMA        SD    Slope      RSI       MACD Rule
+AAPL 177.0839 163.6211 16.837846  4.36082 89.30049  6.8898472 HOLD
+MSFT 334.8462 330.9834 38.173903 10.67710 84.80763 10.8733577 HOLD
+IBM  130.4863 119.5072  9.412558  1.02353 70.28142  0.5750554  BUY
+[1] "AAPL" "MSFT" "IBM" 
+         Date  Close     SMA3   Histogram Rule
+11 2015-03-03 129.36 128.9700  0.02057480  BUY
+12 2015-03-04 128.54 128.9967 -0.02132427 SELL
+15 2015-03-09 127.14 126.7167  0.04873208  BUY
+16 2015-03-10 124.51 126.0833 -0.08910524 SELL
+18 2015-03-12 124.45 123.7333  0.08900890  BUY
+24 2015-03-20 125.90 127.2900 -0.13097547 SELL
+30 2015-03-30 126.37 124.6200  0.18137060  BUY
+PASS December rule 
+PASS Daily filter 
+PASS Source filter 
+37 checks passed
